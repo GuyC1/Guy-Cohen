@@ -1,0 +1,5 @@
+{
+  "name": "RetroPulse AI",
+  "description": "A collaborative team retrospective tool that uses Gemini to summarize feedback, analyze sentiments, and export to Google Docs.",
+  "requestFramePermissions": []
+}

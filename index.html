@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RetroPulse AI | Tech Track Style</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              gett: {
+                yellow: '#FF6B00', // Updated to match the Tech Track Orange
+                black: '#000000',
+                gray: '#F5F5F5',
+                darkGray: '#222222',
+                cardDark: '#1A1A1A',
+              }
+            },
+            animation: {
+              'vote-pop': 'vote-pop 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275)',
+            },
+            keyframes: {
+              'vote-pop': {
+                '0%': { transform: 'scale(1)' },
+                '50%': { transform: 'scale(1.25)' },
+                '100%': { transform: 'scale(1)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .retro-column {
+            min-height: 500px;
+        }
+        .gett-shadow {
+          box-shadow: 0 4px 25px rgba(0,0,0,0.06);
+        }
+        .dark .gett-shadow {
+          box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        ::-webkit-scrollbar {
+          width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+          background: #f1f1f1;
+        }
+        .dark ::-webkit-scrollbar-track {
+          background: #222;
+        }
+        ::-webkit-scrollbar-thumb {
+          background: #ccc;
+          border-radius: 4px;
+        }
+        .dark ::-webkit-scrollbar-thumb {
+          background: #444;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+          background: #999;
+        }
+        .theme-transition * {
+          transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease !important;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "@google/genai": "https://esm.sh/@google/genai@^1.39.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+</head>
+<body class="bg-white dark:bg-gett-black text-gett-black dark:text-white theme-transition">
+    <div id="root"></div>
+</body>
+</html>
